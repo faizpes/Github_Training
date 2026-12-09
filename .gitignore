@@ -1,0 +1,4 @@
+# Ignores all the files in the current directory and all subdirectories
+# files which must not be tracked by git should be added to this file
+
+.env
